@@ -5,16 +5,16 @@
  */
 package com.github.ucchyocean.lc3;
 
+import com.github.ucchyocean.lc3.japanize.JapanizeType;
+import com.github.ucchyocean.lc3.util.EventPriority;
+import com.github.ucchyocean.lc3.util.Utility;
+import com.github.ucchyocean.lc3.util.YamlConfig;
+
 import java.io.File;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.logging.Level;
 import java.util.regex.Pattern;
-
-import com.github.ucchyocean.lc3.japanize.JapanizeType;
-import com.github.ucchyocean.lc3.util.EventPriority;
-import com.github.ucchyocean.lc3.util.Utility;
-import com.github.ucchyocean.lc3.util.YamlConfig;
 
 /**
  * LunaChatのコンフィグクラス

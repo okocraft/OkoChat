@@ -7,8 +7,8 @@ import dev.siroshun.event4j.tree.TreeEventService;
 import net.kyori.adventure.key.Key;
 import net.okocraft.okochat.api.OkoChat;
 import net.okocraft.okochat.api.chat.hide.HideListProvider;
-import net.okocraft.okochat.api.event.OkoChatEvent;
 import net.okocraft.okochat.api.chat.recipient.RecipientProvider;
+import net.okocraft.okochat.api.event.OkoChatEvent;
 import org.jetbrains.annotations.NotNullByDefault;
 
 @NotNullByDefault

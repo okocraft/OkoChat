@@ -5,6 +5,8 @@
  */
 package com.github.ucchyocean.lc3;
 
+import com.github.ucchyocean.lc3.util.Utility;
+
 import java.io.BufferedReader;
 import java.io.File;
 import java.io.FileInputStream;
@@ -18,8 +20,6 @@ import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.Collections;
 import java.util.Date;
-
-import com.github.ucchyocean.lc3.util.Utility;
 
 /**
  * LunaChatロガー

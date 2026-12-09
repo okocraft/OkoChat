@@ -5,20 +5,21 @@
  */
 package com.github.ucchyocean.lc3.channel;
 
-import java.io.File;
-import java.io.FilenameFilter;
-import java.io.IOException;
-import java.nio.charset.StandardCharsets;
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
-import java.util.Objects;
-import java.util.logging.Level;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
-
+import com.github.ucchyocean.lc3.LunaChat;
+import com.github.ucchyocean.lc3.LunaChatAPI;
+import com.github.ucchyocean.lc3.LunaChatConfig;
+import com.github.ucchyocean.lc3.LunaChatLogger;
 import com.github.ucchyocean.lc3.LunaChatVelocity;
+import com.github.ucchyocean.lc3.Messages;
+import com.github.ucchyocean.lc3.NGWordAction;
+import com.github.ucchyocean.lc3.event.EventResult;
+import com.github.ucchyocean.lc3.japanize.JapanizeType;
+import com.github.ucchyocean.lc3.member.ChannelMember;
+import com.github.ucchyocean.lc3.member.ChannelMemberOther;
+import com.github.ucchyocean.lc3.util.ChatColor;
+import com.github.ucchyocean.lc3.util.ClickableFormat;
+import com.github.ucchyocean.lc3.util.Utility;
+import com.github.ucchyocean.lc3.util.YamlConfig;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.serializer.legacy.LegacyComponentSerializer;
 import net.kyori.adventure.text.serializer.plain.PlainTextComponentSerializer;
@@ -32,20 +33,18 @@ import net.okocraft.okochat.core.chat.format.ChatMessageFormatCompiler;
 import net.okocraft.okochat.core.chat.format.placeholder.BuiltinPlaceholders;
 import org.jetbrains.annotations.Nullable;
 
-import com.github.ucchyocean.lc3.LunaChat;
-import com.github.ucchyocean.lc3.LunaChatAPI;
-import com.github.ucchyocean.lc3.LunaChatConfig;
-import com.github.ucchyocean.lc3.LunaChatLogger;
-import com.github.ucchyocean.lc3.Messages;
-import com.github.ucchyocean.lc3.NGWordAction;
-import com.github.ucchyocean.lc3.event.EventResult;
-import com.github.ucchyocean.lc3.japanize.JapanizeType;
-import com.github.ucchyocean.lc3.member.ChannelMember;
-import com.github.ucchyocean.lc3.member.ChannelMemberOther;
-import com.github.ucchyocean.lc3.util.ChatColor;
-import com.github.ucchyocean.lc3.util.ClickableFormat;
-import com.github.ucchyocean.lc3.util.Utility;
-import com.github.ucchyocean.lc3.util.YamlConfig;
+import java.io.File;
+import java.io.FilenameFilter;
+import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Objects;
+import java.util.logging.Level;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 /**
  * チャンネル

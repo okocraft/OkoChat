@@ -5,10 +5,10 @@
  */
 package com.github.ucchyocean.lc3;
 
+import org.jetbrains.annotations.Nullable;
+
 import java.io.File;
 import java.io.IOException;
-
-import org.jetbrains.annotations.Nullable;
 
 /**
  * UUIDのキャッシュデータを管理するクラス

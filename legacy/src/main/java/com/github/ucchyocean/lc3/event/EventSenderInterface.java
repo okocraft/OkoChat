@@ -5,10 +5,10 @@
  */
 package com.github.ucchyocean.lc3.event;
 
+import com.github.ucchyocean.lc3.member.ChannelMember;
+
 import java.util.List;
 import java.util.Map;
-
-import com.github.ucchyocean.lc3.member.ChannelMember;
 
 /**
  * LunaChatのイベント実行インターフェイス

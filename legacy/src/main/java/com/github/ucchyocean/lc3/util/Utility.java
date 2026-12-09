@@ -5,6 +5,9 @@
  */
 package com.github.ucchyocean.lc3.util;
 
+import com.github.ucchyocean.lc3.LunaChat;
+import com.google.common.io.Files;
+
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
 import java.io.File;
@@ -16,9 +19,6 @@ import java.io.OutputStreamWriter;
 import java.util.Locale;
 import java.util.jar.JarFile;
 import java.util.zip.ZipEntry;
-
-import com.github.ucchyocean.lc3.LunaChat;
-import com.google.common.io.Files;
 
 /**
  * ユーティリティクラス

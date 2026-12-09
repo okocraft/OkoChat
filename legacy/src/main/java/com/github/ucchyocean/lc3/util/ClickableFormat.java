@@ -5,18 +5,17 @@
  */
 package com.github.ucchyocean.lc3.util;
 
-import java.text.SimpleDateFormat;
-import java.util.Date;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
-
+import com.github.ucchyocean.lc3.Messages;
+import com.github.ucchyocean.lc3.channel.Channel;
+import com.github.ucchyocean.lc3.member.ChannelMember;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.serializer.legacy.LegacyComponentSerializer;
 import org.jetbrains.annotations.Nullable;
 
-import com.github.ucchyocean.lc3.Messages;
-import com.github.ucchyocean.lc3.channel.Channel;
-import com.github.ucchyocean.lc3.member.ChannelMember;
+import java.text.SimpleDateFormat;
+import java.util.Date;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 /**
  * チャットのフォーマットを作成するユーティリティクラス

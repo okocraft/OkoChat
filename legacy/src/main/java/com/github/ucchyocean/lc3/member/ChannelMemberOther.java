@@ -1,13 +1,12 @@
 package com.github.ucchyocean.lc3.member;
 
+import com.github.ucchyocean.lc3.util.BlockLocation;
 import net.kyori.adventure.audience.Audience;
 import net.kyori.adventure.identity.Identity;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.util.TriState;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
-
-import com.github.ucchyocean.lc3.util.BlockLocation;
 
 import java.util.List;
 import java.util.UUID;
