@@ -5,11 +5,10 @@
  */
 package com.github.ucchyocean.lc3;
 
-import java.util.Collection;
-import java.util.Map;
-
 import com.github.ucchyocean.lc3.channel.Channel;
 import com.github.ucchyocean.lc3.member.ChannelMember;
+
+import java.util.Collection;
 
 /**
  * LunaChat APIクラス

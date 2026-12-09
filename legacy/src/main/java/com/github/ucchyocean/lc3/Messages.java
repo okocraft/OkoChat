@@ -5,17 +5,16 @@
  */
 package com.github.ucchyocean.lc3;
 
-import java.io.File;
-import java.io.IOException;
-import java.util.jar.JarFile;
-import java.util.zip.ZipEntry;
-
 import com.github.ucchyocean.lc3.util.ClickableFormat;
 import com.github.ucchyocean.lc3.util.KeywordReplacer;
 import com.github.ucchyocean.lc3.util.Utility;
 import com.github.ucchyocean.lc3.util.YamlConfig;
-
 import net.kyori.adventure.text.Component;
+
+import java.io.File;
+import java.io.IOException;
+import java.util.jar.JarFile;
+import java.util.zip.ZipEntry;
 
 /**
  * プラグインのメッセージリソース管理クラス
@@ -236,7 +235,7 @@ public class Messages {
     }
 
     /**
-     * &7| 
+     * &7|
      */
     public static String channelInfoPrefix() {
         String msg = resources.getString("channelInfoPrefix");
@@ -1552,7 +1551,7 @@ public class Messages {
     }
 
     /**
-     * &7| 
+     * &7|
      */
     public static String listPlainPrefix() {
         String msg = resources.getString("listPlainPrefix");

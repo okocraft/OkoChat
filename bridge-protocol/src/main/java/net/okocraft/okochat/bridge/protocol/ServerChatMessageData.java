@@ -18,7 +18,7 @@ public record ServerChatMessageData(
         this.senderData.write(out);
         out.writeUTF(GsonComponentSerializer.gson().serialize(this.message));
     }
-    
+
     public static ServerChatMessageData read(DataInput in) throws IOException {
         return new ServerChatMessageData(
                 ServerSenderData.read(in),

@@ -5,9 +5,6 @@
  */
 package com.github.ucchyocean.lc3.command;
 
-import java.util.ArrayList;
-import java.util.Comparator;
-
 import com.github.ucchyocean.lc3.Messages;
 import com.github.ucchyocean.lc3.channel.Channel;
 import com.github.ucchyocean.lc3.member.ChannelMember;
@@ -16,6 +13,9 @@ import com.github.ucchyocean.lc3.util.Utility;
 import net.kyori.adventure.identity.Identity;
 import net.okocraft.okochat.api.OkoChat;
 import net.okocraft.okochat.api.chat.hide.HideList;
+
+import java.util.ArrayList;
+import java.util.Comparator;
 
 /**
  * hideコマンドの実行クラス

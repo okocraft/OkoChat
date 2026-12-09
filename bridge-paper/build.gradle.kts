@@ -1,31 +1,21 @@
 plugins {
-    alias(libs.plugins.bundler)
-    alias(libs.plugins.run.paper)
+    alias(libs.plugins.paperPlugin)
 }
 
-jcommon {
-    setupPaperRepository()
+repositories {
+    mavenCentral()
+}
+
+paperPlugin {
+    paper(libs.platform.paper)
+    paperDescriptor()
+    jarName = "OkoChatBridge-Paper-${project.version}"
 }
 
 dependencies {
-    compileOnly(libs.platform.paper)
-
     implementation(projects.okochatBridgeProtocol)
     implementation(projects.okochatIntegration)
     implementation(projects.okochatIntegrationLuckperms)
     implementation(projects.okochatIntegrationPlaceholderapi)
     implementation(projects.okochatIntegrationVault)
-}
-
-bundler {
-    copyToRootBuildDirectory("OkoChatBridge-Paper-${project.version}")
-    replacePluginVersionForPaper(project.version)
-}
-
-val mcVersion = libs.versions.paper.get().replaceAfter(".build", "").removeSuffix(".build")
-
-tasks {
-    runServer {
-        minecraftVersion(mcVersion)
-    }
 }

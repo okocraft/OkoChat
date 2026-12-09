@@ -5,9 +5,9 @@
  */
 package com.github.ucchyocean.lc3;
 
-import java.io.File;
-
 import com.github.ucchyocean.lc3.event.EventSenderInterface;
+
+import java.io.File;
 
 /**
  * LunaChat
