@@ -1,10 +1,9 @@
 plugins {
-    alias(libs.plugins.bundler)
+    `java-library`
+    alias(libs.plugins.jcommon)
 }
 
-jcommon {
-    setupPaperRepository()
-}
+jdk { release = 25 }
 
 dependencies {
     implementation(projects.okochatApi)
@@ -12,9 +11,4 @@ dependencies {
     implementation(projects.okochatBridgeProtocol)
 
     compileOnly(libs.platform.velocity)
-}
-
-bundler {
-    copyToRootBuildDirectory("OkoChat-Velocity-${project.version}")
-    replacePluginVersionForVelocity(project.version)
 }

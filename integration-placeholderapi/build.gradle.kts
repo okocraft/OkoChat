@@ -1,12 +1,12 @@
-jcommon {
-    setupPaperRepository()
+plugins {
+    `java-library`
+    alias(libs.plugins.jcommon)
 }
 
-repositories {
-    maven("https://repo.extendedclip.com/releases/")
-}
+jdk { release = 25 }
 
 dependencies {
+    compileOnly(libs.annotations)
     compileOnly(libs.platform.paper)
     compileOnly(libs.integration.placeholderapi)
 }

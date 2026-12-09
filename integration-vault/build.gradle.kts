@@ -1,10 +1,9 @@
-jcommon {
-    setupPaperRepository()
+plugins {
+    `java-library`
+    alias(libs.plugins.jcommon)
 }
 
-repositories {
-    maven("https://jitpack.io")
-}
+jdk { release = 25 }
 
 dependencies {
     implementation(projects.okochatIntegration)
